@@ -104,11 +104,8 @@ This project is closed for external contributions. Only specific team members, w
 This project is licensed under the MIT License. The dataset is available under CC0: Public Domain license.
 
 ## Additional Resources and Presentations
-For access to additional project resources, presentations, and shared files, please visit our OneDrive folder:
+For access to additional project resources, presentations, and shared files, and visit our OneDrive folder(ask for permission).
 
-[Access Project Files on OneDrive](https://vandalsuidaho-my.sharepoint.com/:f:/g/personal/sshahi_uidaho_edu/EoZqekJVIzlPg8fURb86ekQBn1kmEFsn7B4GPgBhdjh3-A?e=tPr83K)
-
-This link is intended for use by project team members and other authorized collaborators. Please ensure you have the necessary permissions to access these files.
 
 ## Reference
 - [Loan Default Prediction Dataset by Nikhil](https://www.kaggle.com/datasets/nikhil1e9/loan-default/data) on Kaggle.
